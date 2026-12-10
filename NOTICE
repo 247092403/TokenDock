@@ -1,0 +1,17 @@
+TokenDock
+
+本项目修改自：
+https://github.com/CodeZeno/Claude-Code-Usage-Monitor
+
+原版权声明：
+Copyright (c) 2025 Craig Constable
+
+本项目保留上游 MIT 许可证与原版权声明。TokenDock 是独立社区修改版本，
+不代表上游项目立场，也未获得上游项目背书。完整许可条款见 LICENSE。
+
+当前程序与托盘图标：
+近黑圆角底上的三个白色横杠，是本修改版的程序标识。任务栏单元格不显示品牌图标。
+
+历史 ChatGPT 素材来源（2.1.0 不再编入程序）：
+https://cdn.oaistatic.com/assets/favicon-l4nq08hd.svg
+历史素材与旧版保留用于溯源。不表示 OpenAI 或 DeepSeek 官方关联或背书；品牌标志不纳入本项目的 MIT 许可声明。
